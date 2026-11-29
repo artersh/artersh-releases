@@ -1,10 +1,10 @@
 {
-  "version": "3.1.1",
-  "notes": "Музыкальные клипы, доработки чата, фактчекинга и кинопостановки.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.1/ArtErshSTUDIO-Client-Setup-v3.1.1.exe",
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.1/ArtErshSTUDIO-Client-Setup-v3.1.1-macos-arm64.dmg",
-  "windows_sha256": "b380b1576f4c2e7a2e9c030cd63ccd39df9c93255dcb6d0577cfe1cbdd4e0026",
-  "mac_sha256": "57a0d5a234dd856f54dc858ae69c3028db2f956bed6c86310b55c63b63ce3883",
-  "windows_size": 1631524175,
-  "mac_size": 441093570
+  "version": "3.1.2",
+  "notes": "Доработаны Кинопроект, сценарные инструменты, конвейер слайдов и референсы.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.2/ArtErshSTUDIO-Client-Setup-v3.1.2.exe",
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.2/ArtErshSTUDIO-Client-Setup-v3.1.2-macos-arm64.dmg",
+  "windows_sha256": "f052f51e5f7fe54145b841292771c481797bf5aab92b91c850632c914b256d6f",
+  "mac_sha256": "0eddbd9fe565adfaae3fc5d1c0a1fd5da17d15f305cae4c3b8379a6f40e466ae",
+  "windows_size": 1631642878,
+  "mac_size": 439122193
 }

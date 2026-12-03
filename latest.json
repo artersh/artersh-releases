@@ -1,10 +1,7 @@
 {
-  "version": "3.1.2",
-  "notes": "Доработаны Кинопроект, сценарные инструменты, конвейер слайдов и референсы.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.2/ArtErshSTUDIO-Client-Setup-v3.1.2.exe",
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.2/ArtErshSTUDIO-Client-Setup-v3.1.2-macos-arm64.dmg",
-  "windows_sha256": "f052f51e5f7fe54145b841292771c481797bf5aab92b91c850632c914b256d6f",
-  "mac_sha256": "0eddbd9fe565adfaae3fc5d1c0a1fd5da17d15f305cae4c3b8379a6f40e466ae",
-  "windows_size": 1631642878,
-  "mac_size": 439122193
+  "version": "3.1.3",
+  "notes": "Обновление ХИМЕРЫ для Windows.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.3/ArtErshSTUDIO-Client-Setup-v3.1.3.exe",
+  "windows_sha256": "c207459ef1d01f9c9084e8ef51305efb63b79d159cc547203669b30c1d4e5b15",
+  "windows_size": 1634824442
 }

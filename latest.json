@@ -1,10 +1,10 @@
 {
-  "version": "3.1.5",
-  "notes": "Обновлены сценарии и разбор каналов Медиастудии, раскадровка и инструменты публикации.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.5/ArtErshSTUDIO-Client-Setup-v3.1.5.exe",
-  "windows_sha256": "7b245ea4e62a6b5a31af3d5e34809311720e9269706f41e4953650106c76b4f8",
-  "windows_size": 1635490521,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.5/ArtErshSTUDIO-Client-Setup-v3.1.5-macos-arm64.dmg",
-  "mac_sha256": "426e94764c1b14ccb23b71f41c9865f7bfa97fa85725cc748a2df2d2af9bc801",
-  "mac_size": 448935732
+  "version": "3.1.6",
+  "notes": "Добавлена озвучка Fluera, улучшены раскадровка Медиастудии и монтажная непрерывность Кинопроекта.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.6/ArtErshSTUDIO-Client-Setup-v3.1.6.exe",
+  "windows_sha256": "257a6028d0ae2d67da6d12615d62ab83cbac5f23c2a866f0a2c409dd95ded8ff",
+  "windows_size": 1635569710,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.6/ArtErshSTUDIO-Client-Setup-v3.1.6-macos-arm64.dmg",
+  "mac_sha256": "be3aa1cf802ddc37caa04e9c7146b5b94087042462b2af1bc37788d3598eef26",
+  "mac_size": 448584940
 }

@@ -1,10 +1,10 @@
 {
-  "version": "3.1.7",
-  "notes": "Обновлены сценарии PANIMA, разбор Кадроскопа, монтажные стили и сборка ролика.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.7/ArtErshSTUDIO-Client-Setup-v3.1.7.exe",
-  "windows_sha256": "fc42f8c0dfefae9ab26117a12d2e5d18f3bca016f28203223f8d45775172eaaa",
-  "windows_size": 1636126932,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.7/ArtErshSTUDIO-Client-Setup-v3.1.7-macos-arm64.dmg",
-  "mac_sha256": "5a2344788647bf62af2513b3b5286f4be9375d42889eec0e7a4ae3b9cf4cb1da",
-  "mac_size": 447788315
+  "version": "3.1.8",
+  "notes": "Добавлена озвучка по ролям. Улучшены диалоги, портреты и диагностика кодирования видео.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.8/ArtErshSTUDIO-Client-Setup-v3.1.8.exe",
+  "windows_sha256": "74b40de9766e9d54332ddc246e8768ad5f936ba095e268d1fc552224c4a82d58",
+  "windows_size": 1636745892,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.8/ArtErshSTUDIO-Client-Setup-v3.1.8-macos-arm64.dmg",
+  "mac_sha256": "83f4e2b1206a9b774a32dc8d13407ef6fc57cd42687a30a8d97cd48cded6a885",
+  "mac_size": 452367096
 }

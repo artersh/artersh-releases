@@ -1,10 +1,10 @@
 {
-  "version": "3.1.9",
-  "notes": "Обновлены серверная генерация, непрерывность сцен Кинопроекта и документальный монтаж Медиастудии.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.9/ArtErshSTUDIO-Client-Setup-v3.1.9.exe",
-  "windows_sha256": "739f9c3ac4eb9262de8d54078825a5372666e321add9401872257ec21af0bc09",
-  "windows_size": 1637171616,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.9/ArtErshSTUDIO-Client-Setup-v3.1.9-macos-arm64.dmg",
-  "mac_sha256": "4bdcab1f83db319f726739be16ccb1dd9119074e93cab8aecc498bfeb55803d1",
-  "mac_size": 452477775
+  "version": "3.1.10",
+  "notes": "Обновлены Кинопроект, работа с каналами, озвучка и провайдеры генерации.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.10/ArtErshSTUDIO-Client-Setup-v3.1.10.exe",
+  "windows_sha256": "04565a973f974d075bc94859efe2f4da4016f48d29d3d5d56709020560bd0763",
+  "windows_size": 1643092366,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.10/ArtErshSTUDIO-Client-Setup-v3.1.10-macos-arm64.dmg",
+  "mac_sha256": "85f9b96ea8f3b286a76927cc28ca189681bae746b4fea6348a11cfe6381e2f87",
+  "mac_size": 471985715
 }

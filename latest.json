@@ -1,10 +1,10 @@
 {
-  "version": "3.1.11",
-  "notes": "VIDEOSTORE: отдельные ключи для изображений и видео, сохранение выбора модели и поддержка Nano Banana.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.11/ArtErshSTUDIO-Client-Setup-v3.1.11.exe",
-  "windows_sha256": "5b68426490049c69e8d5b45272734f985355d01571beb8a792d2326d486f6cb5",
-  "windows_size": 1643149138,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.11/ArtErshSTUDIO-Client-Setup-v3.1.11-macos-arm64.dmg",
-  "mac_sha256": "5f03580036ed6e8d843dfd7ce34f6e326fba79810d77e95f8e3ec9d8af283d83",
-  "mac_size": 472492110
+  "version": "3.1.13",
+  "notes": "Исправлены скачивание VIDEOSTORE, восстановление видео по ID и привязка задач к провайдеру.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.13/ArtErshSTUDIO-Client-Setup-v3.1.13.exe",
+  "windows_sha256": "9df6fcd1ab0348034f2909e1be1077851a6b0bf8332e783870a9dcfeba054d33",
+  "windows_size": 1643077429,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.13/ArtErshSTUDIO-Client-Setup-v3.1.13-macos-arm64.dmg",
+  "mac_sha256": "1dd4f132b924fbc1e2f379772fd1e150ea37ec47bf70b66e866595704596c932",
+  "mac_size": 467960884
 }

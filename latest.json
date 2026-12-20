@@ -1,10 +1,7 @@
 {
-  "version": "3.1.13",
-  "notes": "Исправлены скачивание VIDEOSTORE, восстановление видео по ID и привязка задач к провайдеру.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.13/ArtErshSTUDIO-Client-Setup-v3.1.13.exe",
-  "windows_sha256": "9df6fcd1ab0348034f2909e1be1077851a6b0bf8332e783870a9dcfeba054d33",
-  "windows_size": 1643077429,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.13/ArtErshSTUDIO-Client-Setup-v3.1.13-macos-arm64.dmg",
-  "mac_sha256": "1dd4f132b924fbc1e2f379772fd1e150ea37ec47bf70b66e866595704596c932",
-  "mac_size": 467960884
+  "version": "3.1.14",
+  "notes": "Только Windows. Лимиты VIDEOSTORE определяются по тарифу ключа. Для macOS доступна 3.1.13: https://github.com/artersh/artersh-releases/releases/tag/v3.1.13",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.14/ArtErshSTUDIO-Client-Setup-v3.1.14.exe",
+  "windows_sha256": "74435cb749f1f7d4be5064fb939152d26d46ee77ab10d4dad7121c8e89c13d1a",
+  "windows_size": 1643151234
 }

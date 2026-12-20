@@ -1,7 +1,10 @@
 {
-  "version": "3.1.14",
-  "notes": "Только Windows. Лимиты VIDEOSTORE определяются по тарифу ключа. Для macOS доступна 3.1.13: https://github.com/artersh/artersh-releases/releases/tag/v3.1.13",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.14/ArtErshSTUDIO-Client-Setup-v3.1.14.exe",
-  "windows_sha256": "74435cb749f1f7d4be5064fb939152d26d46ee77ab10d4dad7121c8e89c13d1a",
-  "windows_size": 1643151234
+  "version": "3.1.15",
+  "notes": "Добавлена кнопка «Получить» для Chimera API.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.15/ArtErshSTUDIO-Client-Setup-v3.1.15.exe",
+  "windows_sha256": "130fc487ec9409591164dc6496e8bbe40f050e89560732f6fa8dd4933fc3fdc4",
+  "windows_size": 1643390469,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.15/ArtErshSTUDIO-Client-Setup-v3.1.15-macos-arm64.dmg",
+  "mac_sha256": "050442a44466bc8c4703944da1daaf2fe02a413000dfee95766c900674d1c83b",
+  "mac_size": 471281129
 }

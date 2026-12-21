@@ -1,10 +1,10 @@
 {
-  "version": "3.1.15",
-  "notes": "Добавлена кнопка «Получить» для Chimera API.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.15/ArtErshSTUDIO-Client-Setup-v3.1.15.exe",
-  "windows_sha256": "130fc487ec9409591164dc6496e8bbe40f050e89560732f6fa8dd4933fc3fdc4",
-  "windows_size": 1643390469,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.15/ArtErshSTUDIO-Client-Setup-v3.1.15-macos-arm64.dmg",
-  "mac_sha256": "050442a44466bc8c4703944da1daaf2fe02a413000dfee95766c900674d1c83b",
-  "mac_size": 471281129
+  "version": "3.1.16",
+  "notes": "Новый редактор сцен Студии и восстановление неполной раскадровки Кинопроекта.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.16/ArtErshSTUDIO-Client-Setup-v3.1.16.exe",
+  "windows_sha256": "b0bdf3dd94a800bc61ce17a74f2dc50f69c7e38b892ddfd3d11d5f4e789ab5c0",
+  "windows_size": 1643495060,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.16/ArtErshSTUDIO-Client-Setup-v3.1.16-macos-arm64.dmg",
+  "mac_sha256": "169bcc88d604518d573e384f189708ee94dab12633baf987420e8a151f08804e",
+  "mac_size": 471354347
 }

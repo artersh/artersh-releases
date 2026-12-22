@@ -1,10 +1,10 @@
 {
-  "version": "3.1.16",
-  "notes": "Новый редактор сцен Студии и восстановление неполной раскадровки Кинопроекта.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.16/ArtErshSTUDIO-Client-Setup-v3.1.16.exe",
-  "windows_sha256": "b0bdf3dd94a800bc61ce17a74f2dc50f69c7e38b892ddfd3d11d5f4e789ab5c0",
-  "windows_size": 1643495060,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.16/ArtErshSTUDIO-Client-Setup-v3.1.16-macos-arm64.dmg",
-  "mac_sha256": "169bcc88d604518d573e384f189708ee94dab12633baf987420e8a151f08804e",
-  "mac_size": 471354347
+  "version": "3.1.17",
+  "notes": "Восстановление оплаченных генераций, улучшения очереди и паузы, сценариев, озвучки и монтажа.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.17/ArtErshSTUDIO-Client-Setup-v3.1.17.exe",
+  "windows_sha256": "79642d75c67e7ae8fc9a3ecc461c8bb03483d696dd4b72971b1c8c16eeccc14b",
+  "windows_size": 1643784370,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.17/ArtErshSTUDIO-Client-Setup-v3.1.17-macos-arm64.dmg",
+  "mac_sha256": "8c8f9091ea6689e94e0f635466f05cb24df3b735fe43f9aff234b90b7b012704",
+  "mac_size": 472876185
 }

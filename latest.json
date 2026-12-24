@@ -1,10 +1,10 @@
 {
-  "version": "3.1.17",
-  "notes": "Восстановление оплаченных генераций, улучшения очереди и паузы, сценариев, озвучки и монтажа.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.17/ArtErshSTUDIO-Client-Setup-v3.1.17.exe",
-  "windows_sha256": "79642d75c67e7ae8fc9a3ecc461c8bb03483d696dd4b72971b1c8c16eeccc14b",
-  "windows_size": 1643784370,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.17/ArtErshSTUDIO-Client-Setup-v3.1.17-macos-arm64.dmg",
-  "mac_sha256": "8c8f9091ea6689e94e0f635466f05cb24df3b735fe43f9aff234b90b7b012704",
-  "mac_size": 472876185
+  "version": "3.1.18",
+  "notes": "Разбивка документалок по локациям, именованные референсы INFLIGHT и обновлённая справка Chimera API.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.18/ArtErshSTUDIO-Client-Setup-v3.1.18.exe",
+  "windows_sha256": "f78bfabe32ca2d07be9a423d18f8dc2d32a576f78599adfd08939a50515edfc3",
+  "windows_size": 1643783016,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.18/ArtErshSTUDIO-Client-Setup-v3.1.18-macos-arm64.dmg",
+  "mac_sha256": "494a92e4f048bef56fd4486638835d5b5c15e98e633c4415d3c31395c3b9c27b",
+  "mac_size": 468020506
 }

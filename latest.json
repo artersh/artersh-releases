@@ -1,10 +1,10 @@
 {
-  "version": "3.1.19",
-  "notes": "Уточнены формулировки в промптах INFLIGHT и исправлено определение таймкодов SEO-глав с учётом языка озвучки. Установщики для Windows и macOS на Apple Silicon (arm64).",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.19/ArtErshSTUDIO-Client-Setup-v3.1.19.exe",
-  "windows_sha256": "139382d9ee41c6ee5be0cb5bbe487b23e1c9f47a0c8ef37d57c4bdbf864f3e45",
-  "windows_size": 1565390615,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.19/ArtErshSTUDIO-Client-Setup-v3.1.19-macos-arm64.dmg",
-  "mac_sha256": "de6d40562ccb755cb5aeafe804fdd60ed8381f94075012be07fbdcfe53d327e6",
-  "mac_size": 473666927
+  "version": "3.1.20",
+  "notes": "Краткие промпты оживления кадров, возобновление раскадровки с диалогами через пропуски, уточнения INFLIGHT и таймкодов SEO.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.20/ArtErshSTUDIO-Client-Setup-v3.1.20.exe",
+  "windows_sha256": "be22f1859896ff5a670c6ed6eeb2018233147e9288441090adf9a6a9e453b9c5",
+  "windows_size": 1644507447,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.20/ArtErshSTUDIO-Client-Setup-v3.1.20-macos-arm64.dmg",
+  "mac_sha256": "081bdff28b64e2b4b1c10eb1fb3f6240e30537712feae46e111c47a9f758b82d",
+  "mac_size": 474522600
 }

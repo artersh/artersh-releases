@@ -1,10 +1,10 @@
 {
-  "version": "3.1.20",
-  "notes": "Краткие промпты оживления кадров, возобновление раскадровки с диалогами через пропуски, уточнения INFLIGHT и таймкодов SEO.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.20/ArtErshSTUDIO-Client-Setup-v3.1.20.exe",
-  "windows_sha256": "be22f1859896ff5a670c6ed6eeb2018233147e9288441090adf9a6a9e453b9c5",
-  "windows_size": 1644507447,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.20/ArtErshSTUDIO-Client-Setup-v3.1.20-macos-arm64.dmg",
-  "mac_sha256": "081bdff28b64e2b4b1c10eb1fb3f6240e30537712feae46e111c47a9f758b82d",
-  "mac_size": 474522600
+  "version": "3.1.21",
+  "notes": "Химера повторяет сбойные сцены через Chimera API и не отправляет заново уже принятые заказы.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.21/ArtErshSTUDIO-Client-Setup-v3.1.21.exe",
+  "windows_sha256": "cb88dd07a2d3a4797be1d123f9b4bea6b47bc41546d05553afa04cd0bc8c71d5",
+  "windows_size": 1644723990,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.21/ArtErshSTUDIO-Client-Setup-v3.1.21-macos-arm64.dmg",
+  "mac_sha256": "d44e074b3701e17cdc05dcc8419742a7a19b597866c4e9db210c0c35aa384ecd",
+  "mac_size": 473418462
 }

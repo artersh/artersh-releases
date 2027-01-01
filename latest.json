@@ -1,10 +1,10 @@
 {
-  "version": "3.1.21",
-  "notes": "Химера повторяет сбойные сцены через Chimera API и не отправляет заново уже принятые заказы.",
-  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.21/ArtErshSTUDIO-Client-Setup-v3.1.21.exe",
-  "windows_sha256": "cb88dd07a2d3a4797be1d123f9b4bea6b47bc41546d05553afa04cd0bc8c71d5",
-  "windows_size": 1644723990,
-  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.21/ArtErshSTUDIO-Client-Setup-v3.1.21-macos-arm64.dmg",
-  "mac_sha256": "d44e074b3701e17cdc05dcc8419742a7a19b597866c4e9db210c0c35aa384ecd",
-  "mac_size": 473418462
+  "version": "3.1.22",
+  "notes": "Обновлены постановка, озвучка, контроль сцен, восстановление заказов Chimera API и импорт сцен по своим промптам.",
+  "windows": "https://github.com/artersh/artersh-releases/releases/download/v3.1.22/ArtErshSTUDIO-Client-Setup-v3.1.22.exe",
+  "windows_sha256": "717c9c8bf97d32f4390f02ac34c3a49307013d12e548470ef91dc4ecbd1afef1",
+  "windows_size": 1650762009,
+  "mac": "https://github.com/artersh/artersh-releases/releases/download/v3.1.22/ArtErshSTUDIO-Client-Setup-v3.1.22-macos-arm64.dmg",
+  "mac_sha256": "2341a6851c2848192c54453d3185fc37c5966f68ee5242c7ec8fc77c1cfcfe1d",
+  "mac_size": 487319671
 }
